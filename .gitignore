@@ -1,0 +1,11 @@
+config.conf
+*.local.conf
+*password*
+*.log
+__pycache__/
+*.pyc
+*.zip
+*.tar
+.msrm-*
+snap-*/
+generations
